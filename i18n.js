@@ -25,6 +25,29 @@
     if (t.title) document.title = t.title;
     try { localStorage.setItem("ck-lang", lang); } catch (e) {}
   }
+  // 기기 안내 페이지 공통: T[lang].secs = [[제목, [줄...], 사진 설명?], ...] 을 HTML로 바꾼다.
+  // icons[i][j]: 줄 앞 아이콘("1"처럼 숫자면 동그라미 번호, ""면 없음), pics[i]: [[주소, 설명], ...]
+  window.ckSecs = function (icons, pics) {
+    function link(s) { return s.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, '<a href="$2">$1</a>'); }
+    Object.keys(window.T).forEach(function (lang) {
+      var t = window.T[lang];
+      if (typeof t.secs === "string") return;
+      t.secs = t.secs.map(function (sec, i) {
+        var p = (pics && pics[i]) || [];
+        var im = p.length ? '<div class="pics' + (p.length > 1 ? ' two' : '') + '">' + p.map(function (x) {
+          return '<img class="prod" src="' + x[0] + '" alt="' + x[1] + '" loading="lazy">';
+        }).join("") + '</div>' : "";
+        var cap = sec[2] ? '<p class="cap">' + sec[2] + '</p>' : "";
+        var rows = sec[1].map(function (tx, j) {
+          var ic = (icons[i] && icons[i][j]) || "";
+          if (/^\d+$/.test(ic)) ic = '<span class="n">' + ic + '</span>';
+          return '<li>' + (ic ? '<span class="ic" aria-hidden="true">' + ic + '</span>' : "") +
+            '<span class="tx">' + link(tx) + '</span></li>';
+        }).join("");
+        return '<section class="sec"><h2>' + sec[0] + '</h2>' + im + cap + '<ul class="rows">' + rows + '</ul></section>';
+      }).join("");
+    });
+  };
   document.addEventListener("DOMContentLoaded", function () {
     var sel = document.getElementById("lang");
     LANGS.forEach(function (l) {

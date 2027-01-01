@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Heating &amp; Cooling | Copper Key</title>
+<link rel="stylesheet" href="../site.css">
+<script src="../i18n.js"></script>
+</head>
+<body>
+<main>
+  <div class="top">
+    <a class="brand" href="../"><svg viewBox="0 0 68 36" aria-hidden="true"><circle cx="13" cy="18" r="10" fill="none" stroke="#B06234" stroke-width="4"/><circle cx="13" cy="18" r="3.5" fill="none" stroke="#B06234" stroke-width="2.5"/><path d="M23 18h42M56 18v9M63 18v6" stroke="#B06234" stroke-width="4" fill="none"/></svg>COPPER KEY</a>
+    <label class="lang" aria-label="Language"><select id="lang"></select></label>
+  </div>
+
+  <h1 data-t="h1">Heating &amp; Cooling</h1>
+  <p class="sub" data-t="sub">LG air conditioner remote</p>
+
+  <img src="../img/ac_remote.jpg" alt="LG air conditioner remote with labeled buttons" width="1200" height="733">
+
+  <p class="lead" data-t="lead">There is no floor heating here. The air conditioner does both heating and cooling.</p>
+
+  <ol class="steps">
+    <li data-t="st1"><b>1</b> Power: press the red button to turn it on or off.</li>
+    <li data-t="st2"><b>2</b> Mode: press <span class="kr">운전선택</span> until you see <span class="kr">난방</span> (Heat). It changes in this order: Cool, Auto, Dry, Heat, Fan.</li>
+    <li data-t="st3"><b>3</b> Temperature: press <span class="kr">온도</span> up or down. 22 to 24°C is cozy in winter.</li>
+    <li data-t="st4"><b>4</b> Fan speed: press <span class="kr">바람세기</span> + or -.</li>
+    <li data-t="st5"><b>5</b> Air direction: <span class="kr">상하바람</span> moves the air up and down, <span class="kr">좌우바람</span> left and right.</li>
+    <li data-t="st6"><b>6</b> Timer: <span class="kr">취침</span> is a sleep timer, <span class="kr">꺼짐</span> turns it off after a set time.</li>
+  </ol>
+
+  <div class="note">
+    <div data-t="winter"><b>In winter, please use Heat (난방) only.</b> Rooms share outdoor units, so if you hear 5 beeps, just switch back to Heat.</div>
+    <div class="words" data-t="words"></div>
+    <div style="margin-top:8px" data-t="off">You don't need the other buttons. Please turn it off when you go out. Thank you!</div>
+  </div>
+
+  <a class="back" href="../" data-t="back">← House guide</a>
+  <footer data-t="foot">Questions? Message us on Airbnb anytime.</footer>
+</main>
+<script>
+var K = function (s) { return '<span class="kr">' + s + '</span>'; };
+var W = function (a) { var k = ["냉방","난방","제습","송풍","AI"]; return k.map(function (x, i) { return "<span>" + x + " = " + a[i] + "</span>"; }).join(""); };
+window.T = {
+  en: {title:"Heating & Cooling | Copper Key", h1:"Heating &amp; Cooling", sub:"LG air conditioner remote",
+    lead:"There is no floor heating here. The air conditioner does both heating and cooling.",
+    st1:"<b>1</b> Power: press the red button to turn it on or off.",
+    st2:"<b>2</b> Mode: press "+K("운전선택")+" until you see "+K("난방")+" (Heat). It changes in this order: Cool, Auto, Dry, Heat, Fan.",
+    st3:"<b>3</b> Temperature: press "+K("온도")+" up or down. 22 to 24°C is cozy in winter.",
+    st4:"<b>4</b> Fan speed: press "+K("바람세기")+" + or -.",
+    st5:"<b>5</b> Air direction: "+K("상하바람")+" moves the air up and down, "+K("좌우바람")+" left and right.",
+    st6:"<b>6</b> Timer: "+K("취침")+" is a sleep timer, "+K("꺼짐")+" turns it off after a set time.",
+    winter:"<b>In winter, please use Heat (난방) only.</b> Rooms share outdoor units, so if you hear 5 beeps, just switch back to Heat.",
+    words:W(["Cool", "Heat", "Dry", "Fan", "Auto"]),
+    off:"You don't need the other buttons. Please turn it off when you go out. Thank you!",
+    back:"← House guide", foot:"Questions? Message us on Airbnb anytime."},
+  ko: {title:"냉난방기 사용법 | 카퍼키", h1:"냉난방기 사용법", sub:"LG 에어컨 리모컨",
+    lead:"바닥 난방은 없어요. 에어컨 하나로 냉방과 난방을 모두 해요.",
+    st1:"<b>1</b> 전원: 빨간 버튼으로 켜고 꺼요.",
+    st2:"<b>2</b> 모드: "+K("운전선택")+"을 눌러 "+K("난방")+"이 나올 때까지 눌러요. 냉방 → 자동 → 제습 → 난방 → 송풍 순서로 바뀌어요.",
+    st3:"<b>3</b> 온도: "+K("온도")+" 위·아래로 맞춰요. 겨울에는 22~24°C가 적당해요.",
+    st4:"<b>4</b> 바람 세기: "+K("바람세기")+" + 또는 -.",
+    st5:"<b>5</b> 바람 방향: "+K("상하바람")+"은 위아래, "+K("좌우바람")+"은 좌우로 움직여요.",
+    st6:"<b>6</b> 예약: "+K("취침")+"은 취침 예약, "+K("꺼짐")+"은 정한 시간 뒤에 꺼져요.",
+    winter:"<b>겨울에는 난방만 써 주세요.</b> 여러 방이 실외기를 같이 써서, 삐 소리가 5번 나면 다시 난방으로 바꿔 주세요.",
+    words:"<span>리모컨 화면 글자: 냉방 · 난방 · 제습 · 송풍 · AI(자동)</span>",
+    off:"다른 버튼은 쓰지 않아도 돼요. 외출할 때는 꺼 주세요. 감사합니다!",
+    back:"← 숙소 안내", foot:"궁금한 점은 언제든 에어비앤비 메시지로 물어봐 주세요."},
+  "zh-CN": {title:"冷暖空调使用方法 | Copper Key", h1:"冷暖空调使用方法", sub:"LG 空调遥控器",
+    lead:"房间没有地暖。空调同时负责制冷和制热。",
+    st1:"<b>1</b> 电源：按红色按钮开关。",
+    st2:"<b>2</b> 模式：按 "+K("운전선택")+"，直到屏幕显示 "+K("난방")+"（制热）。切换顺序：制冷、自动、除湿、制热、送风。",
+    st3:"<b>3</b> 温度：按 "+K("온도")+" 上下调节。冬天 22–24°C 最舒适。",
+    st4:"<b>4</b> 风速：按 "+K("바람세기")+" + 或 -。",
+    st5:"<b>5</b> 风向："+K("상하바람")+" 上下摆风，"+K("좌우바람")+" 左右摆风。",
+    st6:"<b>6</b> 定时："+K("취침")+" 是睡眠定时，"+K("꺼짐")+" 在设定时间后关机。",
+    winter:"<b>冬天请只使用制热（난방）。</b>几个房间共用室外机，如果听到 5 声“哔”，请切换回制热。",
+    words:W(["制冷", "制热", "除湿", "送风", "自动"]),
+    off:"其他按钮不需要使用。外出时请关闭空调，谢谢！",
+    back:"← 入住指南", foot:"如有任何问题，请随时通过 Airbnb 给我们发消息。"},
+  "zh-TW": {title:"冷暖氣空調使用方法 | Copper Key", h1:"冷暖氣空調使用方法", sub:"LG 冷氣遙控器",
+    lead:"房間沒有地暖。冷氣同時負責冷氣和暖氣。",
+    st1:"<b>1</b> 電源：按紅色按鈕開關。",
+    st2:"<b>2</b> 模式：按 "+K("운전선택")+"，直到螢幕顯示 "+K("난방")+"（暖氣）。切換順序：冷氣、自動、除濕、暖氣、送風。",
+    st3:"<b>3</b> 溫度：按 "+K("온도")+" 上下調整。冬天 22–24°C 最舒適。",
+    st4:"<b>4</b> 風速：按 "+K("바람세기")+" + 或 -。",
+    st5:"<b>5</b> 風向："+K("상하바람")+" 上下擺風，"+K("좌우바람")+" 左右擺風。",
+    st6:"<b>6</b> 定時："+K("취침")+" 是睡眠定時，"+K("꺼짐")+" 在設定時間後關機。",
+    winter:"<b>冬天請只使用暖氣（난방）。</b>幾個房間共用室外機，如果聽到 5 聲「嗶」，請切換回暖氣。",
+    words:W(["冷氣", "暖氣", "除濕", "送風", "自動"]),
+    off:"其他按鈕不需要使用。外出時請關閉冷氣，謝謝！",
+    back:"← 入住指南", foot:"如有任何問題，請隨時透過 Airbnb 傳訊息給我們。"},
+  ja: {title:"冷暖房の使い方 | Copper Key", h1:"冷暖房（エアコン）の使い方", sub:"LG エアコンのリモコン",
+    lead:"床暖房はありません。エアコン1台で冷房も暖房も行います。",
+    st1:"<b>1</b> 電源：赤いボタンでオン・オフ。",
+    st2:"<b>2</b> モード："+K("운전선택")+" を押して "+K("난방")+"（暖房）を表示させます。冷房 → 自動 → 除湿 → 暖房 → 送風 の順に切り替わります。",
+    st3:"<b>3</b> 温度："+K("온도")+" の上下で調整。冬は 22〜24°C が快適です。",
+    st4:"<b>4</b> 風量："+K("바람세기")+" の + / -。",
+    st5:"<b>5</b> 風向き："+K("상하바람")+" は上下、"+K("좌우바람")+" は左右に動きます。",
+    st6:"<b>6</b> タイマー："+K("취침")+" はおやすみタイマー、"+K("꺼짐")+" は設定した時間後に切れます。",
+    winter:"<b>冬は暖房（난방）のみお使いください。</b>複数の部屋で室外機を共有しているため、ピッと5回鳴ったら暖房に戻してください。",
+    words:W(["冷房", "暖房", "除湿", "送風", "自動"]),
+    off:"他のボタンは使わなくて大丈夫です。外出時はオフにしてください。ありがとうございます！",
+    back:"← ハウスガイド", foot:"ご不明な点は、いつでも Airbnb のメッセージでお知らせください。"}
+};
+</script>
+</body>
+</html>

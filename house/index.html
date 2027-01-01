@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>House Rules &amp; Info | Copper Key</title>
+<link rel="stylesheet" href="../site.css">
+<script src="../i18n.js"></script>
+</head>
+<body>
+<main>
+  <div class="top">
+    <a class="brand" href="../"><svg viewBox="0 0 68 36" aria-hidden="true"><circle cx="13" cy="18" r="10" fill="none" stroke="#B06234" stroke-width="4"/><circle cx="13" cy="18" r="3.5" fill="none" stroke="#B06234" stroke-width="2.5"/><path d="M23 18h42M56 18v9M63 18v6" stroke="#B06234" stroke-width="4" fill="none"/></svg>COPPER KEY</a>
+    <label class="lang" aria-label="Language"><select id="lang"></select></label>
+  </div>
+
+  <h1 data-t="h1">House Rules &amp; Info</h1>
+  <p class="lead" data-t="lead"></p>
+  <div data-t="secs"></div>
+  <p class="thanks" data-t="thanks"></p>
+
+  <a class="back" href="../" data-t="back">← House guide</a>
+  <footer data-t="foot">Questions? Message us on Airbnb anytime.</footer>
+</main>
+<script>
+var ICONS = [["📍","🕓","🔑","🛗","🚗","🧳","✈️"],["📶","🌡️","🧴","🛏️","🍳","🧺","📺","👶"],
+  ["🤫","👟","🚭","👥","🪜","☕","🍽️","🚾","🚽","🐟","💡","📷"],["🕚","🗑️"],["💬","🚨","🏪"]];
+var KR = '<span class="kr">서울 중구 마른내로12길 22</span>';
+window.T = {
+  en: {title:"House Rules & Info | Copper Key", h1:"House Rules &amp; Info",
+    lead:"Welcome to Copper Key. Here is what you need for your stay.",
+    secs:[["1. Arrival",[
+      "6th floor, 22 Mareunnae-ro 12-gil, Jung-gu, Seoul. For a taxi, show the driver: "+KR,
+      "Check-in from 4:00 PM / Check-out by 11:00 AM",
+      "Self check-in: we send your room number and door code by Airbnb message before you arrive. Arriving late at night is fine.",
+      "Take the elevator to the 6th floor. No stairs with heavy bags.",
+      "No parking in the building. You can use the CJ Building underground lot nearby (24 hours, KRW 1,000 per 10 min, max KRW 30,000 per day, resets at midnight).",
+      "Luggage storage before check-in or after check-out is possible. Please message us in advance.",
+      "Incheon Airport: airport bus 6001 to the last stop (Baiton Hotel), then a 7 min walk. Gimpo Airport: subway Line 5 to Euljiro 4-ga Station, then an 11 min walk."]],
+     ["2. In your room",[
+      "Wi-Fi: COPPER KEY. The password is in your check-in message.",
+      "There is no floor heating. The air conditioner does both heating and cooling. See the [[heating &amp; cooling guide|../ac/]].",
+      "Bathroom: shampoo, conditioner, body wash and a hair dryer",
+      "Fresh linens and towels for every guest, always",
+      "Rooms 601, 602, 603: kitchen with a fridge and basic cookware. Room 604: mini fridge under the bed. Every room: kettle, tea and coffee.",
+      "Rooms 601 and 603: washing machine",
+      "Smart TV: please sign in to your own Netflix or YouTube, and sign out before you leave.",
+      "Baby crib and high chair on request (601, 602, 603). Please ask when you book."]],
+     ["3. Please note",[
+      "Quiet time from 10 PM to 8 AM. No parties. Our neighbors are close.",
+      "Please take off your shoes at the entrance.",
+      "No smoking anywhere, including the bathroom, hallway and stairs.",
+      "Only booked guests may stay or visit. No pets.",
+      "The upper loft beds are not for children under 6.",
+      "Please use the kettle only to boil water.",
+      "Please don't eat on the beds.",
+      "Please don't dye or bleach hair in the bathroom. It stains tiles and towels for good.",
+      "Only toilet paper in the toilet. No wipes, pads or food.",
+      "Please avoid very strong smelling food, such as grilled fish.",
+      "When you go out, please turn off the lights and the air conditioner.",
+      "Security cameras cover the shared hallway and the elevator area only. There are no cameras inside your room."]],
+     ["4. Check-out",[
+      "By 11:00 AM",
+      "Before you leave, please sort your trash into the bins."]],
+     ["5. Need help?",[
+      "Message us on Airbnb. We reply within 30 minutes, 9 AM to 10 PM.",
+      "Emergency: 112 (police), 119 (ambulance, fire). Tourist help line 1330 works 24 hours in English.",
+      "Nearby: 24 hour CU convenience store 2 min, pharmacy 5 min, police box 1 min, 24 hour emergency room at the National Medical Center 13 min on foot."]]],
+    thanks:"Thank you for helping us keep Copper Key clean for the next guests ❤️",
+    back:"← House guide", foot:"Questions? Message us on Airbnb anytime."},
+  ko: {title:"숙소 이용 안내 | 카퍼키", h1:"숙소 이용 안내",
+    lead:"카퍼키에 오신 것을 환영해요. 머무는 동안 필요한 것을 모았어요.",
+    secs:[["1. 도착",[
+      "서울 중구 마른내로12길 22, 6층. 택시를 타면 기사님께 이 주소를 보여 주세요.",
+      "체크인 오후 4시부터 / 체크아웃 오전 11시까지",
+      "셀프 체크인: 도착 전에 에어비앤비 메시지로 방 번호와 도어락 비밀번호를 보내 드려요. 늦은 밤에 도착해도 괜찮아요.",
+      "엘리베이터로 6층까지 올라오세요. 무거운 짐을 들고 계단을 오를 일이 없어요.",
+      "건물에는 주차할 수 없어요. 근처 CJ 빌딩 지하 주차장을 이용해 주세요(24시간, 10분 1,000원, 하루 최대 30,000원, 자정이 지나면 새로 계산).",
+      "체크인 전이나 체크아웃 뒤에 짐을 맡길 수 있어요. 미리 메시지로 물어봐 주세요.",
+      "인천공항: 6001번 공항버스 종점(베이튼호텔)에서 내려 걸어서 7분. 김포공항: 지하철 5호선 을지로4가역에서 걸어서 11분."]],
+     ["2. 방 안",[
+      "와이파이: COPPER KEY. 비밀번호는 체크인 메시지에 있어요.",
+      "바닥 난방은 없어요. 에어컨으로 난방과 냉방을 해요. [[냉난방기 사용법|../ac/]]을 봐 주세요.",
+      "욕실: 샴푸, 컨디셔너, 바디워시, 헤어드라이어",
+      "침구와 수건은 손님마다 새로 바꿔요.",
+      "601·602·603호: 냉장고와 기본 조리도구가 있는 주방. 604호: 침대 아래 미니 냉장고. 모든 방: 전기 포트, 차, 커피",
+      "601·603호: 세탁기",
+      "스마트 TV: 본인 넷플릭스·유튜브 계정으로 로그인하고, 나가기 전에 로그아웃해 주세요.",
+      "아기 침대와 아기 의자는 요청하면 준비해 드려요(601·602·603호). 예약할 때 말씀해 주세요."]],
+     ["3. 지켜 주세요",[
+      "밤 10시부터 아침 8시까지는 조용히 해 주세요. 파티는 안 돼요. 이웃이 가까워요.",
+      "현관에서 신발을 벗어 주세요.",
+      "욕실, 복도, 계단을 포함해 모든 곳이 금연이에요.",
+      "예약한 손님만 묵거나 방문할 수 있어요. 반려동물은 안 돼요.",
+      "위층(로프트) 침대는 6세 미만 어린이가 쓸 수 없어요.",
+      "전기 포트는 물 끓이는 데만 써 주세요.",
+      "침대에서는 음식을 드시지 말아 주세요.",
+      "욕실에서 염색이나 탈색을 하지 말아 주세요. 타일과 수건에 얼룩이 남아요.",
+      "변기에는 휴지만 넣어 주세요. 물티슈, 생리대, 음식은 안 돼요.",
+      "생선구이처럼 냄새가 강한 요리는 피해 주세요.",
+      "외출할 때는 조명과 에어컨을 꺼 주세요.",
+      "보안 카메라는 공용 복도와 엘리베이터 앞에만 있어요. 방 안에는 카메라가 없어요."]],
+     ["4. 체크아웃",[
+      "오전 11시까지예요.",
+      "나가기 전에 쓰레기를 분리해서 통에 넣어 주세요."]],
+     ["5. 도움이 필요하면",[
+      "에어비앤비 메시지로 연락 주세요. 오전 9시부터 밤 10시까지 30분 안에 답해요.",
+      "긴급: 112(경찰), 119(구급·화재). 관광 통역 안내 1330(24시간).",
+      "근처: 24시간 CU 편의점 2분, 약국 5분, 지구대 1분, 국립중앙의료원 24시간 응급실 걸어서 13분."]]],
+    thanks:"다음 손님을 위해 깨끗하게 써 주셔서 감사해요 ❤️",
+    back:"← 숙소 안내", foot:"궁금한 점은 언제든 에어비앤비 메시지로 물어봐 주세요."},
+  "zh-CN": {title:"入住须知 | Copper Key", h1:"入住须知",
+    lead:"欢迎来到 Copper Key。住宿期间需要的信息都在这里。",
+    secs:[["1. 抵达",[
+      "首尔中区 Mareunnae-ro 12-gil 22，6 楼。坐出租车时，请把这个韩文地址给司机看："+KR,
+      "入住时间 下午 4:00 起 / 退房时间 上午 11:00 前",
+      "自助入住：抵达前我们会通过 Airbnb 消息发送房间号和门锁密码。深夜抵达也没问题。",
+      "请乘电梯到 6 楼，不用提着重行李爬楼梯。",
+      "楼内无法停车。可使用附近 CJ 大厦的地下停车场（24 小时，每 10 分钟 KRW 1,000，每天最高 KRW 30,000，过了午夜重新计费）。",
+      "入住前或退房后可以寄存行李，请提前给我们发消息。",
+      "仁川机场：乘 6001 路机场大巴到终点站（Baiton Hotel），再步行 7 分钟。金浦机场：乘地铁 5 号线到乙支路 4 街站，再步行 11 分钟。"]],
+     ["2. 房内",[
+      "Wi-Fi：COPPER KEY。密码在入住消息里。",
+      "没有地暖，空调负责制热和制冷。请看[[冷暖空调使用方法|../ac/]]。",
+      "浴室：洗发水、护发素、沐浴露、吹风机",
+      "每位客人都会换上干净的床品和毛巾。",
+      "601、602、603 号房：带冰箱和基本厨具的厨房。604 号房：床下有迷你冰箱。所有房间：电热水壶、茶和咖啡。",
+      "601、603 号房：洗衣机",
+      "智能电视：请登录您自己的 Netflix 或 YouTube 账号，离开前请退出登录。",
+      "婴儿床和儿童餐椅可按需提供（601、602、603 号房），请在预订时告诉我们。"]],
+     ["3. 注意事项",[
+      "晚上 10 点到早上 8 点请保持安静。禁止派对，邻居离得很近。",
+      "请在门口脱鞋。",
+      "所有地方禁止吸烟，包括浴室、走廊和楼梯。",
+      "只有预订的客人可以入住或来访。禁止携带宠物。",
+      "6 岁以下儿童不可使用上层（阁楼）床位。",
+      "电热水壶请只用来烧水。",
+      "请勿在床上吃东西。",
+      "请勿在浴室染发或漂发，会在瓷砖和毛巾上留下洗不掉的污渍。",
+      "马桶里只能丢卫生纸，请勿丢湿巾、卫生巾或食物。",
+      "请避免烹饪气味很重的食物，例如烤鱼。",
+      "外出时请关灯并关闭空调。",
+      "监控摄像头只在公共走廊和电梯口，房间内没有摄像头。"]],
+     ["4. 退房",[
+      "请在上午 11:00 前退房。",
+      "离开前请把垃圾分类放进垃圾桶。"]],
+     ["5. 需要帮助",[
+      "请通过 Airbnb 给我们发消息。上午 9 点到晚上 10 点，30 分钟内回复。",
+      "紧急情况：112（警察）、119（急救、火警）。旅游咨询热线 1330，24 小时，提供中文服务。",
+      "附近：24 小时 CU 便利店 2 分钟，药店 5 分钟，派出所 1 分钟，国立中央医疗院 24 小时急诊 步行 13 分钟。"]]],
+    thanks:"感谢您帮我们为下一位客人保持 Copper Key 干净整洁 ❤️",
+    back:"← 入住指南", foot:"如有任何问题，请随时通过 Airbnb 给我们发消息。"},
+  "zh-TW": {title:"入住須知 | Copper Key", h1:"入住須知",
+    lead:"歡迎來到 Copper Key。住宿期間需要的資訊都在這裡。",
+    secs:[["1. 抵達",[
+      "首爾中區 Mareunnae-ro 12-gil 22，6 樓。搭計程車時，請把這個韓文地址給司機看："+KR,
+      "入住時間 下午 4:00 起 / 退房時間 上午 11:00 前",
+      "自助入住：抵達前我們會透過 Airbnb 訊息傳送房號和門鎖密碼。深夜抵達也沒問題。",
+      "請搭電梯到 6 樓，不用提著重行李爬樓梯。",
+      "大樓內無法停車。可使用附近 CJ 大樓的地下停車場（24 小時，每 10 分鐘 KRW 1,000，每天最高 KRW 30,000，過了午夜重新計費）。",
+      "入住前或退房後可以寄放行李，請提前傳訊息給我們。",
+      "仁川機場：搭 6001 號機場巴士到終點站（Baiton Hotel），再步行 7 分鐘。金浦機場：搭地鐵 5 號線到乙支路 4 街站，再步行 11 分鐘。"]],
+     ["2. 房內",[
+      "Wi-Fi：COPPER KEY。密碼在入住訊息裡。",
+      "沒有地暖，由冷氣負責暖氣和冷氣。請看[[冷暖氣空調使用方法|../ac/]]。",
+      "浴室：洗髮精、潤髮乳、沐浴乳、吹風機",
+      "每位客人都會換上乾淨的寢具和毛巾。",
+      "601、602、603 號房：有冰箱和基本廚具的廚房。604 號房：床下有迷你冰箱。所有房間：電熱水壺、茶和咖啡。",
+      "601、603 號房：洗衣機",
+      "智慧電視：請登入您自己的 Netflix 或 YouTube 帳號，離開前請登出。",
+      "嬰兒床和兒童餐椅可依需求提供（601、602、603 號房），請在預訂時告訴我們。"]],
+     ["3. 注意事項",[
+      "晚上 10 點到早上 8 點請保持安靜。禁止派對，鄰居離得很近。",
+      "請在門口脫鞋。",
+      "所有地方禁止吸菸，包括浴室、走廊和樓梯。",
+      "只有預訂的客人可以入住或來訪。禁止攜帶寵物。",
+      "6 歲以下兒童不可使用上層（閣樓）床位。",
+      "電熱水壺請只用來燒水。",
+      "請勿在床上吃東西。",
+      "請勿在浴室染髮或漂髮，會在磁磚和毛巾上留下洗不掉的污漬。",
+      "馬桶裡只能丟衛生紙，請勿丟濕紙巾、衛生棉或食物。",
+      "請避免烹調氣味很重的食物，例如烤魚。",
+      "外出時請關燈並關閉冷氣。",
+      "監視器只在公共走廊和電梯口，房間內沒有監視器。"]],
+     ["4. 退房",[
+      "請在上午 11:00 前退房。",
+      "離開前請把垃圾分類丟進垃圾桶。"]],
+     ["5. 需要幫忙",[
+      "請透過 Airbnb 傳訊息給我們。上午 9 點到晚上 10 點，30 分鐘內回覆。",
+      "緊急情況：112（警察）、119（救護、火警）。旅遊諮詢專線 1330，24 小時，提供中文服務。",
+      "附近：24 小時 CU 便利商店 2 分鐘，藥局 5 分鐘，派出所 1 分鐘，國立中央醫療院 24 小時急診 步行 13 分鐘。"]]],
+    thanks:"感謝您幫我們為下一位客人保持 Copper Key 乾淨整潔 ❤️",
+    back:"← 入住指南", foot:"如有任何問題，請隨時透過 Airbnb 傳訊息給我們。"},
+  ja: {title:"ご滞在のご案内 | Copper Key", h1:"ご滞在のご案内",
+    lead:"Copper Key へようこそ。ご滞在に必要なことをまとめました。",
+    secs:[["1. ご到着",[
+      "ソウル市中区 Mareunnae-ro 12-gil 22、6階。タクシーでは、この韓国語の住所を運転手に見せてください："+KR,
+      "チェックイン 午後 4:00 から / チェックアウト 午前 11:00 まで",
+      "セルフチェックイン：ご到着前に、Airbnb のメッセージで部屋番号とドアロックの暗証番号をお送りします。深夜のご到着でも大丈夫です。",
+      "エレベーターで 6階までお上がりください。重い荷物を持って階段を上る必要はありません。",
+      "建物内に駐車場はありません。近くの CJ ビルの地下駐車場をご利用ください（24時間、10分ごとに KRW 1,000、一日の上限 KRW 30,000、日付が変わると料金は新たに計算）。",
+      "チェックイン前やチェックアウト後の荷物のお預かりができます。事前にメッセージでご連絡ください。",
+      "仁川空港：空港バス 6001番で終点（Baiton Hotel）まで、そこから徒歩 7分。金浦空港：地下鉄 5号線で乙支路4街駅まで、そこから徒歩 11分。"]],
+     ["2. お部屋の中",[
+      "Wi-Fi：COPPER KEY。パスワードはチェックインのメッセージにあります。",
+      "床暖房はありません。エアコンで暖房と冷房をします。[[冷暖房（エアコン）の使い方|../ac/]]をご覧ください。",
+      "浴室：シャンプー、コンディショナー、ボディソープ、ヘアドライヤー",
+      "寝具とタオルはお客様ごとに新しいものをご用意しています。",
+      "601・602・603号室：冷蔵庫と基本的な調理器具のあるキッチン。604号室：ベッド下にミニ冷蔵庫。全室：電気ケトル、お茶、コーヒー",
+      "601・603号室：洗濯機",
+      "スマートテレビ：ご自身の Netflix や YouTube にログインし、お帰りの前にログアウトしてください。",
+      "ベビーベッドとベビーチェアはご希望に応じてご用意します（601・602・603号室）。ご予約の際にお知らせください。"]],
+     ["3. お守りください",[
+      "夜 10時から朝 8時までは静かにお過ごしください。パーティーはご遠慮ください。近くに住民の方がいます。",
+      "玄関で靴をお脱ぎください。",
+      "浴室、廊下、階段を含め、全面禁煙です。",
+      "ご予約のお客様以外の宿泊・訪問はできません。ペットは不可です。",
+      "上段（ロフト）のベッドは 6歳未満のお子様はご利用いただけません。",
+      "電気ケトルはお湯を沸かすためだけにお使いください。",
+      "ベッドの上でのお食事はご遠慮ください。",
+      "浴室での毛染め・ブリーチはご遠慮ください。タイルやタオルに落ちないシミが残ります。",
+      "トイレにはトイレットペーパーだけを流してください。ウェットティッシュ、ナプキン、食べ物は流さないでください。",
+      "焼き魚など、においの強い料理はお控えください。",
+      "外出の際は、照明とエアコンをお切りください。",
+      "防犯カメラは共用の廊下とエレベーター前だけにあります。お部屋の中にカメラはありません。"]],
+     ["4. チェックアウト",[
+      "午前 11:00 までにお願いします。",
+      "お帰りの前に、ゴミを分別してゴミ箱に入れてください。"]],
+     ["5. お困りのときは",[
+      "Airbnb のメッセージでご連絡ください。午前 9時から夜 10時まで、30分以内にお返事します。",
+      "緊急時：112（警察）、119（救急・火事）。観光案内 1330 は 24時間、日本語対応です。",
+      "近く：24時間営業の CU コンビニ 2分、薬局 5分、交番 1分、国立中央医療院の 24時間救急 徒歩 13分。"]]],
+    thanks:"次のお客様のために、きれいにお使いいただきありがとうございます ❤️",
+    back:"← ハウスガイド", foot:"ご不明な点は、いつでも Airbnb のメッセージでお知らせください。"}
+};
+// 섹션 배열 → HTML. [[글자|주소]]는 링크로 바꾼다.
+(function () {
+  function link(s) { return s.replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g, '<a href="$2">$1</a>'); }
+  Object.keys(window.T).forEach(function (lang) {
+    var t = window.T[lang];
+    t.secs = t.secs.map(function (sec, i) {
+      var rows = sec[1].map(function (tx, j) {
+        return '<li><span class="ic" aria-hidden="true">' + ICONS[i][j] + '</span><span class="tx">' + link(tx) + '</span></li>';
+      }).join("");
+      return '<section class="sec"><h2>' + sec[0] + '</h2><ul class="rows">' + rows + '</ul></section>';
+    }).join("");
+  });
+})();
+</script>
+</body>
+</html>

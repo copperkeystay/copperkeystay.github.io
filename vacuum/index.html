@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Vacuum Cleaner | Copper Key</title>
+<link rel="stylesheet" href="../site.css">
+<script src="../i18n.js"></script>
+</head>
+<body>
+<main>
+  <div class="top">
+    <a class="brand" href="../"><svg viewBox="0 0 68 36" aria-hidden="true"><circle cx="13" cy="18" r="10" fill="none" stroke="#B06234" stroke-width="4"/><circle cx="13" cy="18" r="3.5" fill="none" stroke="#B06234" stroke-width="2.5"/><path d="M23 18h42M56 18v9M63 18v6" stroke="#B06234" stroke-width="4" fill="none"/></svg>COPPER KEY</a>
+    <label class="lang" aria-label="Language"><select id="lang"></select></label>
+  </div>
+
+  <h1 data-t="h1">Vacuum Cleaner</h1>
+  <p class="sub" data-t="sub">Cordless vacuum · 6th floor hallway</p>
+  <p class="lead" data-t="lead"></p>
+  <div data-t="secs"></div>
+
+  <a class="back" href="../" data-t="back">← House guide</a>
+  <footer data-t="foot">Questions? Message us on Airbnb anytime.</footer>
+</main>
+<script>
+var ICONS = [["1", "2", "3"], ["💧", "🙏"]];
+var PICS = [[["../img/vacuum.jpg", "Cordless vacuum and its station"]]];
+window.T = {
+  en: {title: "Vacuum Cleaner | Copper Key", h1: "Vacuum Cleaner", sub: "Cordless vacuum · 6th floor hallway",
+    lead: "A shared vacuum stands on its station in the 6th floor hallway. Feel free to use it.",
+    secs: [["How to use", [
+      "Lift the vacuum off the station.",
+      "Press the power button on the handle to start. Press it again to stop.",
+      "When you finish, put it back on the station. It charges and empties the dust by itself."]],
+     ["Please", [
+      "Don't vacuum water, wet spills or broken glass.",
+      "Bring it back to the hallway right after use, so the next guest can use it."]]],
+    back: "← House guide", foot: "Questions? Message us on Airbnb anytime."},
+  ko: {title: "청소기 사용법 | 카퍼키", h1: "청소기 사용법", sub: "무선 청소기 · 6층 복도",
+    lead: "6층 복도에 함께 쓰는 청소기가 거치대에 세워져 있어요. 편하게 쓰세요.",
+    secs: [["쓰는 법", [
+      "청소기를 거치대에서 들어 올려요.",
+      "손잡이의 전원 버튼을 누르면 켜지고, 한 번 더 누르면 꺼져요.",
+      "다 쓰면 거치대에 다시 꽂아 주세요. 충전과 먼지통 비우기가 자동으로 돼요."]],
+     ["부탁드려요", [
+      "물, 젖은 것, 깨진 유리는 빨아들이지 말아 주세요.",
+      "다음 손님도 쓸 수 있게, 쓰고 나면 바로 복도에 돌려놓아 주세요."]]],
+    back: "← 숙소 안내", foot: "궁금한 점은 언제든 에어비앤비 메시지로 물어봐 주세요."},
+  "zh-CN": {title: "吸尘器使用方法 | Copper Key", h1: "吸尘器使用方法", sub: "无线吸尘器 · 6 楼走廊",
+    lead: "6 楼走廊的底座上有一台公用吸尘器，欢迎随时使用。",
+    secs: [["使用方法", [
+      "把吸尘器从底座上拿起来。",
+      "按手柄上的电源键开始，再按一次停止。",
+      "用完请放回底座。它会自动充电并清空集尘盒。"]],
+     ["请注意", [
+      "请不要吸水、湿的东西或碎玻璃。",
+      "用完请马上放回走廊，方便下一位客人使用。"]]],
+    back: "← 入住指南", foot: "如有任何问题，请随时通过 Airbnb 给我们发消息。"},
+  "zh-TW": {title: "吸塵器使用方法 | Copper Key", h1: "吸塵器使用方法", sub: "無線吸塵器 · 6 樓走廊",
+    lead: "6 樓走廊的底座上有一台公用吸塵器，歡迎隨時使用。",
+    secs: [["使用方法", [
+      "把吸塵器從底座上拿起來。",
+      "按手把上的電源鍵開始，再按一次停止。",
+      "用完請放回底座。它會自動充電並清空集塵盒。"]],
+     ["請注意", [
+      "請不要吸水、濕的東西或碎玻璃。",
+      "用完請馬上放回走廊，方便下一位客人使用。"]]],
+    back: "← 入住指南", foot: "如有任何問題，請隨時透過 Airbnb 傳訊息給我們。"},
+  ja: {title: "掃除機の使い方 | Copper Key", h1: "掃除機の使い方", sub: "コードレス掃除機 · 6階廊下",
+    lead: "6階の廊下に共用の掃除機がスタンドに立ててあります。ご自由にお使いください。",
+    secs: [["使い方", [
+      "掃除機をスタンドから持ち上げます。",
+      "持ち手の電源ボタンを押すとスタート、もう一度押すと止まります。",
+      "使い終わったらスタンドに戻してください。充電とゴミ捨てが自動で行われます。"]],
+     ["お願い", [
+      "水や濡れたもの、割れたガラスは吸わないでください。",
+      "次の方も使えるよう、使い終わったらすぐに廊下へ戻してください。"]]],
+    back: "← ハウスガイド", foot: "ご不明な点は、いつでも Airbnb のメッセージでお知らせください。"}
+};
+window.ckSecs(ICONS, PICS);
+</script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Kitchen | Copper Key</title>
+<link rel="stylesheet" href="../site.css">
+<script src="../i18n.js"></script>
+</head>
+<body>
+<main>
+  <div class="top">
+    <a class="brand" href="../"><svg viewBox="0 0 68 36" aria-hidden="true"><circle cx="13" cy="18" r="10" fill="none" stroke="#B06234" stroke-width="4"/><circle cx="13" cy="18" r="3.5" fill="none" stroke="#B06234" stroke-width="2.5"/><path d="M23 18h42M56 18v9M63 18v6" stroke="#B06234" stroke-width="4" fill="none"/></svg>COPPER KEY</a>
+    <label class="lang" aria-label="Language"><select id="lang"></select></label>
+  </div>
+
+  <h1 data-t="h1">Kitchen</h1>
+  <p class="sub" data-t="sub">Fridge · Microwave · Induction cooktop</p>
+  <p class="lead" data-t="lead"></p>
+  <div data-t="secs"></div>
+
+  <a class="back" href="../" data-t="back">← House guide</a>
+  <footer data-t="foot">Questions? Message us on Airbnb anytime.</footer>
+</main>
+<script>
+var K = function (s) { return '<span class="kr">' + s + '</span>'; };
+var ICONS = [["❄️", "🗑️"], ["1", "2", "3", "4", "⚠️"], ["1", "2", "3", "🍳", "🔒", "🔥"]];
+var PICS = [[["../img/fridge_white.jpg", "LG fridge, white"], ["../img/fridge_silver.jpg", "LG fridge, silver"]],
+  [["../img/microwave.jpg", "CUCKOO microwave"]], [["../img/induction.jpg", "Two-burner induction cooktop"]]];
+window.T = {
+  en: {title: "Kitchen | Copper Key", h1: "Kitchen", sub: "Fridge · Microwave · Induction cooktop",
+    lead: "Rooms 601, 602 and 603 have a kitchen. Room 604 has a mini fridge under the bed.",
+    secs: [["Fridge", [
+      "Freezer on top, fridge below.",
+      "Please take your food with you or throw it away when you check out."], "601 · 602: white / 603: silver"],
+     ["Microwave", [
+      "Put your food in the middle. The floor is flat and does not turn.",
+      "Turn the dial toward " + K("시간") + " (+) to set the time.",
+      "Press " + K("시작") + " to start. Pressing it again adds 30 seconds.",
+      K("정지/취소") + " stops or cancels.",
+      "No metal, foil or closed containers."], "601 · 602: white / 603: black"],
+     ["Induction cooktop", [
+      "Touch ⏻ on the right to turn it on.",
+      "Put your pot on a circle, then touch + for that burner. The left − + is one burner, the right − + is the other.",
+      "Touch − to lower the heat. Touch ⏻ to turn it off.",
+      "All the pots and pans in the room work on it.",
+      "Buttons not responding? The lock is on. Touch and hold the 🔒 key for a few seconds.",
+      "The glass stays hot for a while after cooking."]]],
+    back: "← House guide", foot: "Questions? Message us on Airbnb anytime."},
+  ko: {title: "주방 가전 사용법 | 카퍼키", h1: "주방 가전 사용법", sub: "냉장고 · 전자레인지 · 인덕션",
+    lead: "601·602·603호에는 주방이 있어요. 604호는 침대 아래에 미니 냉장고가 있어요.",
+    secs: [["냉장고", [
+      "위쪽이 냉동실, 아래쪽이 냉장실이에요.",
+      "체크아웃할 때 음식은 가져가시거나 버려 주세요."], "601·602호: 흰색 / 603호: 실버"],
+     ["전자레인지", [
+      "음식을 가운데에 놓아요. 바닥이 평평하고 돌아가지 않아요.",
+      "다이얼을 " + K("시간") + "(+) 쪽으로 돌려 시간을 맞춰요.",
+      K("시작") + " 을 누르면 돌아가요. 한 번 더 누르면 30초씩 늘어나요.",
+      K("정지/취소") + " 로 멈추거나 취소해요.",
+      "금속, 은박지, 뚜껑을 꽉 닫은 용기는 넣지 말아 주세요."], "601·602호: 흰색 / 603호: 블랙"],
+     ["인덕션", [
+      "오른쪽 ⏻ 을 눌러 켜요.",
+      "냄비를 동그라미 위에 올리고 그 화구의 + 를 눌러요. 왼쪽 − + 가 한 화구, 오른쪽 − + 가 다른 화구예요.",
+      "− 로 불을 줄이고, ⏻ 로 꺼요.",
+      "방에 있는 냄비와 프라이팬은 모두 쓸 수 있어요.",
+      "버튼이 안 눌리면 잠금이 켜진 거예요. 🔒 버튼을 몇 초 길게 눌러 주세요.",
+      "요리가 끝난 뒤에도 유리판이 한동안 뜨거워요."]]],
+    back: "← 숙소 안내", foot: "궁금한 점은 언제든 에어비앤비 메시지로 물어봐 주세요."},
+  "zh-CN": {title: "厨房电器使用方法 | Copper Key", h1: "厨房电器使用方法", sub: "冰箱 · 微波炉 · 电磁炉",
+    lead: "601、602、603 号房有厨房。604 号房的床下有迷你冰箱。",
+    secs: [["冰箱", [
+      "上层是冷冻室，下层是冷藏室。",
+      "退房时请把食物带走或扔掉。"], "601 · 602：白色 / 603：银色"],
+     ["微波炉", [
+      "把食物放在中间。底盘是平的，不会转动。",
+      "把旋钮转向 " + K("시간") + "（+）设定时间。",
+      "按 " + K("시작") + " 开始。再按一次增加 30 秒。",
+      K("정지/취소") + " 用来暂停或取消。",
+      "请不要放入金属、锡纸或密封容器。"], "601 · 602：白色 / 603：黑色"],
+     ["电磁炉", [
+      "按右侧的 ⏻ 开机。",
+      "把锅放在圆圈上，再按该炉头的 +。左边的 − + 控制一个炉头，右边的 − + 控制另一个。",
+      "按 − 调小火力，按 ⏻ 关机。",
+      "房间里的锅和平底锅都可以使用。",
+      "按钮没反应？说明童锁开着。请长按 🔒 键几秒钟。",
+      "做完饭后，玻璃面板还会烫一段时间。"]]],
+    back: "← 入住指南", foot: "如有任何问题，请随时通过 Airbnb 给我们发消息。"},
+  "zh-TW": {title: "廚房電器使用方法 | Copper Key", h1: "廚房電器使用方法", sub: "冰箱 · 微波爐 · 電磁爐",
+    lead: "601、602、603 號房有廚房。604 號房的床下有迷你冰箱。",
+    secs: [["冰箱", [
+      "上層是冷凍庫，下層是冷藏室。",
+      "退房時請把食物帶走或丟掉。"], "601 · 602：白色 / 603：銀色"],
+     ["微波爐", [
+      "把食物放在中間。底盤是平的，不會轉動。",
+      "把旋鈕轉向 " + K("시간") + "（+）設定時間。",
+      "按 " + K("시작") + " 開始。再按一次增加 30 秒。",
+      K("정지/취소") + " 用來暫停或取消。",
+      "請不要放入金屬、鋁箔紙或密封容器。"], "601 · 602：白色 / 603：黑色"],
+     ["電磁爐", [
+      "按右側的 ⏻ 開機。",
+      "把鍋子放在圓圈上，再按該爐口的 +。左邊的 − + 控制一個爐口，右邊的 − + 控制另一個。",
+      "按 − 調小火力，按 ⏻ 關機。",
+      "房間裡的鍋子和平底鍋都可以使用。",
+      "按鈕沒反應？表示童鎖開著。請長按 🔒 鍵幾秒鐘。",
+      "煮完後，玻璃面板還會燙一段時間。"]]],
+    back: "← 入住指南", foot: "如有任何問題，請隨時透過 Airbnb 傳訊息給我們。"},
+  ja: {title: "キッチン家電の使い方 | Copper Key", h1: "キッチン家電の使い方", sub: "冷蔵庫 · 電子レンジ · IHコンロ",
+    lead: "601・602・603号室にはキッチンがあります。604号室はベッドの下にミニ冷蔵庫があります。",
+    secs: [["冷蔵庫", [
+      "上が冷凍室、下が冷蔵室です。",
+      "チェックアウトの際、食べ物はお持ち帰りいただくか捨ててください。"], "601・602：白 / 603：シルバー"],
+     ["電子レンジ", [
+      "食べ物は真ん中に置いてください。庫内はフラットで回転しません。",
+      "ダイヤルを " + K("시간") + "（+）の方へ回して時間を合わせます。",
+      K("시작") + " を押すとスタートします。もう一度押すと 30秒ずつ延長されます。",
+      K("정지/취소") + " で停止・取り消しします。",
+      "金属、アルミホイル、密閉した容器は入れないでください。"], "601・602：白 / 603：黒"],
+     ["IHコンロ", [
+      "右側の ⏻ を押して電源を入れます。",
+      "鍋を円の上に置き、そのコンロの + を押します。左の − + が一方のコンロ、右の − + がもう一方です。",
+      "− で火力を弱め、⏻ で切ります。",
+      "お部屋にある鍋とフライパンはすべて使えます。",
+      "ボタンが反応しないときはロックがかかっています。🔒 キーを数秒長押ししてください。",
+      "調理後もしばらくガラス面が熱いのでご注意ください。"]]],
+    back: "← ハウスガイド", foot: "ご不明な点は、いつでも Airbnb のメッセージでお知らせください。"}
+};
+window.ckSecs(ICONS, PICS);
+</script>
+</body>
+</html>

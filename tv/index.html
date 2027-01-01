@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>TV | Copper Key</title>
+<link rel="stylesheet" href="../site.css">
+<script src="../i18n.js"></script>
+</head>
+<body>
+<main>
+  <div class="top">
+    <a class="brand" href="../"><svg viewBox="0 0 68 36" aria-hidden="true"><circle cx="13" cy="18" r="10" fill="none" stroke="#B06234" stroke-width="4"/><circle cx="13" cy="18" r="3.5" fill="none" stroke="#B06234" stroke-width="2.5"/><path d="M23 18h42M56 18v9M63 18v6" stroke="#B06234" stroke-width="4" fill="none"/></svg>COPPER KEY</a>
+    <label class="lang" aria-label="Language"><select id="lang"></select></label>
+  </div>
+
+  <h1 data-t="h1">TV</h1>
+  <p class="sub" data-t="sub">Room 601: B tv · Rooms 602 and 603: Google TV</p>
+  <p class="lead" data-t="lead"></p>
+  <div data-t="secs"></div>
+
+  <a class="back" href="../" data-t="back">← House guide</a>
+  <footer data-t="foot">Questions? Message us on Airbnb anytime.</footer>
+</main>
+<script>
+var K = function (s) { return '<span class="kr">' + s + '</span>'; };
+var ICONS = [["1", "2", "3", "4", "💡", "📡"], ["1", "2", "3", "↔️", "👶"], ["🚪"]];
+var PICS = [[], [["../img/tv_32.jpg", "32 inch TV on a rolling stand"], ["../img/tv_43.jpg", "43 inch TV on a rolling stand"]]];
+window.T = {
+  en: {title: "TV | Copper Key", h1: "TV", sub: "Room 601: B tv · Rooms 602 and 603: Google TV",
+    lead: "Sign in with your own Netflix or YouTube account, and please sign out before you leave.",
+    secs: [["Room 601 · TV with B tv", [
+      "Press the red ⏻ at the top of the B tv remote. It turns on the TV and the B tv box together.",
+      "The 🏠 button opens the menu. The NETFLIX, YouTube and Disney+ buttons open those apps.",
+      K("VOL") + " changes the volume, " + K("CH") + " changes the channel. " + K("편성표") + " shows the TV guide.",
+      K("이전") + " goes back, " + K("나가기") + " closes the menu.",
+      "Only the TV or only the box came on? " + K("TV 전원") + " powers the TV, " + K("B tv 전원") + " powers the box.",
+      "You can also watch Korean TV channels."]],
+     ["Rooms 602 and 603 · Google TV", [
+      "Press the power button on the TV remote.",
+      "Open YouTube, Netflix and other apps from the home screen.",
+      "Sign in inside each app with your own account. Please don't change the TV's Google account or settings.",
+      "The TV is on a rolling stand. To move it, hold the pole, not the screen, and push slowly.",
+      "Please don't let children hang on the stand or pull it."], "602: 32 inch / 603: 43 inch"],
+     ["Before you leave", [
+      "Please sign out of every app you used. In most apps: your profile icon → Sign out."]]],
+    back: "← House guide", foot: "Questions? Message us on Airbnb anytime."},
+  ko: {title: "TV 보는 법 | 카퍼키", h1: "TV 보는 법", sub: "601호: B tv · 602·603호: 구글 TV",
+    lead: "넷플릭스·유튜브는 본인 계정으로 로그인하시고, 나가기 전에 로그아웃해 주세요.",
+    secs: [["601호 · B tv", [
+      "B tv 리모컨 맨 위의 빨간 ⏻ 을 눌러요. TV와 B tv가 같이 켜져요.",
+      "🏠 버튼은 메뉴예요. NETFLIX, YouTube, Disney+ 버튼을 누르면 바로 열려요.",
+      K("VOL") + " 은 소리, " + K("CH") + " 는 채널이에요. " + K("편성표") + " 로 방송 시간을 볼 수 있어요.",
+      K("이전") + " 은 뒤로, " + K("나가기") + " 는 메뉴 닫기예요.",
+      "TV나 셋톱박스 하나만 켜졌다면 " + K("TV 전원") + " 은 TV만, " + K("B tv 전원") + " 은 셋톱박스만 켜고 꺼요.",
+      "한국 TV 채널도 볼 수 있어요."]],
+     ["602·603호 · 구글 TV", [
+      "TV 리모컨의 전원 버튼을 눌러요.",
+      "홈 화면에서 유튜브, 넷플릭스 같은 앱을 열어요.",
+      "각 앱 안에서 본인 계정으로 로그인해 주세요. TV의 구글 계정과 설정은 바꾸지 말아 주세요.",
+      "TV는 바퀴 달린 스탠드에 있어요. 옮길 때는 화면 말고 기둥을 잡고 천천히 밀어 주세요.",
+      "아이가 스탠드에 매달리거나 잡아당기지 않게 해 주세요."], "602호: 32인치 / 603호: 43인치"],
+     ["나가기 전에", [
+      "쓰신 앱은 모두 로그아웃해 주세요. 대부분 앱에서 프로필 아이콘 → 로그아웃이에요."]]],
+    back: "← 숙소 안내", foot: "궁금한 점은 언제든 에어비앤비 메시지로 물어봐 주세요."},
+  "zh-CN": {title: "电视使用方法 | Copper Key", h1: "电视使用方法", sub: "601 号房：B tv · 602、603 号房：Google TV",
+    lead: "请用您自己的 Netflix 或 YouTube 账号登录，离开前请退出登录。",
+    secs: [["601 号房 · B tv", [
+      "按 B tv 遥控器最上方的红色 ⏻，电视和 B tv 机顶盒会一起打开。",
+      "🏠 键打开菜单。按 NETFLIX、YouTube、Disney+ 键可直接打开这些应用。",
+      K("VOL") + " 调音量，" + K("CH") + " 换频道。" + K("편성표") + " 是节目表。",
+      K("이전") + " 返回上一步，" + K("나가기") + " 关闭菜单。",
+      "只有电视或只有机顶盒打开了？" + K("TV 전원") + " 只开关电视，" + K("B tv 전원") + " 只开关机顶盒。",
+      "也可以收看韩国电视频道。"]],
+     ["602、603 号房 · Google TV", [
+      "按电视遥控器上的电源键。",
+      "在主屏幕打开 YouTube、Netflix 等应用。",
+      "请在各个应用里用您自己的账号登录。请不要更改电视的 Google 账号和设置。",
+      "电视装在带轮子的支架上。移动时请扶着立柱，不要扶屏幕，慢慢推。",
+      "请不要让孩子吊挂或拉扯支架。"], "602：32 英寸 / 603：43 英寸"],
+     ["离开之前", [
+      "请退出您用过的所有应用。大多数应用：点头像 → 退出登录。"]]],
+    back: "← 入住指南", foot: "如有任何问题，请随时通过 Airbnb 给我们发消息。"},
+  "zh-TW": {title: "電視使用方法 | Copper Key", h1: "電視使用方法", sub: "601 號房：B tv · 602、603 號房：Google TV",
+    lead: "請用您自己的 Netflix 或 YouTube 帳號登入，離開前請登出。",
+    secs: [["601 號房 · B tv", [
+      "按 B tv 遙控器最上方的紅色 ⏻，電視和 B tv 機上盒會一起開啟。",
+      "🏠 鍵開啟選單。按 NETFLIX、YouTube、Disney+ 鍵可直接開啟這些應用程式。",
+      K("VOL") + " 調音量，" + K("CH") + " 換頻道。" + K("편성표") + " 是節目表。",
+      K("이전") + " 返回上一步，" + K("나가기") + " 關閉選單。",
+      "只有電視或只有機上盒開了？" + K("TV 전원") + " 只開關電視，" + K("B tv 전원") + " 只開關機上盒。",
+      "也可以收看韓國電視頻道。"]],
+     ["602、603 號房 · Google TV", [
+      "按電視遙控器上的電源鍵。",
+      "在主畫面開啟 YouTube、Netflix 等應用程式。",
+      "請在各個應用程式裡用您自己的帳號登入。請不要更改電視的 Google 帳號和設定。",
+      "電視裝在有輪子的支架上。移動時請扶著立柱，不要扶螢幕，慢慢推。",
+      "請不要讓孩子吊掛或拉扯支架。"], "602：32 吋 / 603：43 吋"],
+     ["離開之前", [
+      "請登出您用過的所有應用程式。大多數應用程式：點頭像 → 登出。"]]],
+    back: "← 入住指南", foot: "如有任何問題，請隨時透過 Airbnb 傳訊息給我們。"},
+  ja: {title: "テレビの使い方 | Copper Key", h1: "テレビの使い方", sub: "601号室：B tv · 602・603号室：Google TV",
+    lead: "Netflix や YouTube はご自身のアカウントでログインし、お帰りの前にログアウトしてください。",
+    secs: [["601号室 · B tv", [
+      "B tv リモコンのいちばん上の赤い ⏻ を押します。テレビと B tv が一緒につきます。",
+      "🏠 ボタンでメニューが開きます。NETFLIX、YouTube、Disney+ ボタンで各アプリがすぐ開きます。",
+      K("VOL") + " は音量、" + K("CH") + " はチャンネルです。" + K("편성표") + " で番組表が見られます。",
+      K("이전") + " は戻る、" + K("나가기") + " はメニューを閉じます。",
+      "テレビかセットトップボックスの片方だけついたときは、" + K("TV 전원") + " がテレビ、" + K("B tv 전원") + " がボックスの電源です。",
+      "韓国のテレビ番組も見られます。"]],
+     ["602・603号室 · Google TV", [
+      "テレビのリモコンの電源ボタンを押します。",
+      "ホーム画面から YouTube や Netflix などのアプリを開きます。",
+      "各アプリの中でご自身のアカウントでログインしてください。テレビの Google アカウントや設定は変更しないでください。",
+      "テレビはキャスター付きスタンドに付いています。動かすときは画面ではなく支柱を持って、ゆっくり押してください。",
+      "お子さまがスタンドにぶら下がったり、引っぱったりしないようご注意ください。"], "602：32インチ / 603：43インチ"],
+     ["お帰りの前に", [
+      "使ったアプリはすべてログアウトしてください。多くのアプリでは、プロフィールアイコン → ログアウトです。"]]],
+    back: "← ハウスガイド", foot: "ご不明な点は、いつでも Airbnb のメッセージでお知らせください。"}
+};
+window.ckSecs(ICONS, PICS);
+</script>
+</body>
+</html>

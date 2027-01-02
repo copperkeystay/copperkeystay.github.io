@@ -17,7 +17,7 @@
   </div>
 
   <h1 data-t="h1">Kitchen</h1>
-  <p class="sub" data-t="sub">Fridge · Microwave · Induction cooktop</p>
+  <p class="sub" data-t="sub">Fridge · Microwave · Induction cooktop · Dining table</p>
   <p class="lead" data-t="lead"></p>
   <div data-t="secs"></div>
 
@@ -26,11 +26,11 @@
 </main>
 <script>
 var K = function (s) { return '<span class="kr">' + s + '</span>'; };
-var ICONS = [["❄️", "🗑️"], ["1", "2", "3", "4", "⚠️"], ["1", "2", "3", "🍳", "🔒", "🔥"]];
+var ICONS = [["❄️", "🗑️"], ["1", "2", "3", "4", "⚠️"], ["1", "2", "3", "🍳", "🔒", "🔥"], ["⚠️", "🍲", "🚫", "💬"]];
 var PICS = [[["../img/fridge_white.jpg", "LG fridge, white"], ["../img/fridge_silver.jpg", "LG fridge, silver"]],
   [["../img/microwave.jpg", "CUCKOO microwave"]], [["../img/induction.jpg", "Two-burner induction cooktop"]]];
 window.T = {
-  en: {title: "Kitchen | Copper Key", h1: "Kitchen", sub: "Fridge · Microwave · Induction cooktop",
+  en: {title: "Kitchen | Copper Key", h1: "Kitchen", sub: "Fridge · Microwave · Induction cooktop · Dining table",
     lead: "Rooms 601, 602 and 603 have a kitchen. Room 604 has a mini fridge under the bed.",
     secs: [["Fridge", [
       "Freezer on top, fridge below.",
@@ -47,9 +47,14 @@ window.T = {
       "Touch − to lower the heat. Touch ⏻ to turn it off.",
       "All the pots and pans in the room work on it.",
       "Buttons not responding? The lock is on. Touch and hold the 🔒 key for a few seconds.",
-      "The glass stays hot for a while after cooking."]]],
+      "The glass stays hot for a while after cooking."]],
+     ["Dining table (601)", [
+      "The table top is ceramic. A hard knock can crack or chip it. The edges and corners chip most easily.",
+      "Please put pots, bottles and cans down gently, and don't hit the table with anything hard.",
+      "Please don't sit or stand on the table.",
+      "Please don't move the table. If you need it moved, message us."]]],
     back: "← House guide", foot: "Questions? Message us on Airbnb anytime."},
-  ko: {title: "주방 가전 사용법 | 카퍼키", h1: "주방 가전 사용법", sub: "냉장고 · 전자레인지 · 인덕션",
+  ko: {title: "주방 가전 사용법 | 카퍼키", h1: "주방 가전 사용법", sub: "냉장고 · 전자레인지 · 인덕션 · 식탁",
     lead: "601·602·603호에는 주방이 있어요. 604호는 침대 아래에 미니 냉장고가 있어요.",
     secs: [["냉장고", [
       "위쪽이 냉동실, 아래쪽이 냉장실이에요.",
@@ -66,9 +71,14 @@ window.T = {
       "− 로 불을 줄이고, ⏻ 로 꺼요.",
       "방에 있는 냄비와 프라이팬은 모두 쓸 수 있어요.",
       "버튼이 안 눌리면 잠금이 켜진 거예요. 🔒 버튼을 몇 초 길게 눌러 주세요.",
-      "요리가 끝난 뒤에도 유리판이 한동안 뜨거워요."]]],
+      "요리가 끝난 뒤에도 유리판이 한동안 뜨거워요."]],
+     ["식탁 (601호)", [
+      "식탁 윗판이 세라믹이에요. 세게 부딪히면 금이 가거나 깨질 수 있어요. 특히 모서리가 약해요.",
+      "냄비, 병, 캔은 살살 내려놓고, 단단한 물건으로 식탁을 두드리지 말아 주세요.",
+      "식탁 위에 앉거나 올라서지 말아 주세요.",
+      "식탁은 옮기지 말아 주세요. 옮겨야 하면 메시지로 말씀해 주세요."]]],
     back: "← 숙소 안내", foot: "궁금한 점은 언제든 에어비앤비 메시지로 물어봐 주세요."},
-  "zh-CN": {title: "厨房电器使用方法 | Copper Key", h1: "厨房电器使用方法", sub: "冰箱 · 微波炉 · 电磁炉",
+  "zh-CN": {title: "厨房电器使用方法 | Copper Key", h1: "厨房电器使用方法", sub: "冰箱 · 微波炉 · 电磁炉 · 餐桌",
     lead: "601、602、603 号房有厨房。604 号房的床下有迷你冰箱。",
     secs: [["冰箱", [
       "上层是冷冻室，下层是冷藏室。",
@@ -85,9 +95,14 @@ window.T = {
       "按 − 调小火力，按 ⏻ 关机。",
       "房间里的锅和平底锅都可以使用。",
       "按钮没反应？说明童锁开着。请长按 🔒 键几秒钟。",
-      "做完饭后，玻璃面板还会烫一段时间。"]]],
+      "做完饭后，玻璃面板还会烫一段时间。"]],
+     ["餐桌（601）", [
+      "桌面是陶瓷材质，受到重击可能会开裂或崩口，边缘和桌角最容易崩。",
+      "锅、瓶子和罐子请轻轻放下，请不要用坚硬的东西敲击桌面。",
+      "请不要坐在或站在桌子上。",
+      "请不要移动桌子。如需移动，请给我们发消息。"]]],
     back: "← 入住指南", foot: "如有任何问题，请随时通过 Airbnb 给我们发消息。"},
-  "zh-TW": {title: "廚房電器使用方法 | Copper Key", h1: "廚房電器使用方法", sub: "冰箱 · 微波爐 · 電磁爐",
+  "zh-TW": {title: "廚房電器使用方法 | Copper Key", h1: "廚房電器使用方法", sub: "冰箱 · 微波爐 · 電磁爐 · 餐桌",
     lead: "601、602、603 號房有廚房。604 號房的床下有迷你冰箱。",
     secs: [["冰箱", [
       "上層是冷凍庫，下層是冷藏室。",
@@ -104,9 +119,14 @@ window.T = {
       "按 − 調小火力，按 ⏻ 關機。",
       "房間裡的鍋子和平底鍋都可以使用。",
       "按鈕沒反應？表示童鎖開著。請長按 🔒 鍵幾秒鐘。",
-      "煮完後，玻璃面板還會燙一段時間。"]]],
+      "煮完後，玻璃面板還會燙一段時間。"]],
+     ["餐桌（601）", [
+      "桌面是陶瓷材質，受到重擊可能會裂開或崩角，邊緣和桌角最容易崩。",
+      "鍋子、瓶子和罐子請輕輕放下，請不要用堅硬的東西敲擊桌面。",
+      "請不要坐在或站在桌子上。",
+      "請不要移動桌子。如需移動，請傳訊息給我們。"]]],
     back: "← 入住指南", foot: "如有任何問題，請隨時透過 Airbnb 傳訊息給我們。"},
-  ja: {title: "キッチン家電の使い方 | Copper Key", h1: "キッチン家電の使い方", sub: "冷蔵庫 · 電子レンジ · IHコンロ",
+  ja: {title: "キッチン家電の使い方 | Copper Key", h1: "キッチン家電の使い方", sub: "冷蔵庫 · 電子レンジ · IHコンロ · ダイニングテーブル",
     lead: "601・602・603号室にはキッチンがあります。604号室はベッドの下にミニ冷蔵庫があります。",
     secs: [["冷蔵庫", [
       "上が冷凍室、下が冷蔵室です。",
@@ -123,7 +143,12 @@ window.T = {
       "− で火力を弱め、⏻ で切ります。",
       "お部屋にある鍋とフライパンはすべて使えます。",
       "ボタンが反応しないときはロックがかかっています。🔒 キーを数秒長押ししてください。",
-      "調理後もしばらくガラス面が熱いのでご注意ください。"]]],
+      "調理後もしばらくガラス面が熱いのでご注意ください。"]],
+     ["ダイニングテーブル（601）", [
+      "天板はセラミックです。強くぶつけると、ひびや欠けが出ることがあります。縁と角が特に欠けやすいです。",
+      "鍋やビン、缶はそっと置いてください。硬い物でテーブルをたたかないでください。",
+      "テーブルの上に座ったり、乗ったりしないでください。",
+      "テーブルは動かさないでください。移動が必要なときはメッセージでお知らせください。"]]],
     back: "← ハウスガイド", foot: "ご不明な点は、いつでも Airbnb のメッセージでお知らせください。"}
 };
 window.ckSecs(ICONS, PICS);
